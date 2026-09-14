@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="MediCare — Production-quality Doctor Appointment & Telehealth Platform with Online and In-Clinic multi-mode scheduling." />
+  <meta name="keywords"
+    content="Doctor Appointment, Telehealth, Healthcare SaaS, Online Consultation, Clinic Visit, MediCare" />
+  <meta name="author" content="MediCare Healthcare Systems" />
+  <title>MediCare — Better Care. Better Connected.</title>
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.getRegistrations().then(function(registrations) {
+        for (let r of registrations) { r.unregister(); }
+      });
+    }
+  </script>
+
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css?v=3.1" />
+  <link rel="stylesheet" href="css/base.css?v=3.1" />
+  <link rel="stylesheet" href="css/components.css?v=3.1" />
+  <link rel="stylesheet" href="css/layout.css?v=3.1" />
+  <link rel="stylesheet" href="css/views.css?v=3.1" />
+</head>
+
+<body>
+
+  <!-- Public Sticky Navbar (Visible on Landing, Login, Register) -->
+  <div id="public-nav-container"></div>
+
+  <!-- Public Main Viewport (Landing, Login, Register) -->
+  <main id="app-viewport"></main>
+
+  <!-- Authenticated App Shell (Patient, Doctor, and Admin Portals) -->
+  <div id="app-shell-container" class="app-shell" style="display: none;">
+    <!-- Left Navigation Sidebar -->
+    <aside id="app-sidebar-container" class="app-sidebar"></aside>
+
+    <!-- Main Content Layout -->
+    <div class="app-main">
+      <!-- Top Authenticated Header -->
+      <header id="app-header-container" class="app-header"></header>
+
+      <!-- Main Portal Viewport -->
+      <div id="main-content-viewport" class="app-content"></div>
+    </div>
+  </div>
+
+  <!-- Floating Toast Notification Mount -->
+  <div id="toast-mount" class="toast-container"></div>
+
+  <!-- Core Scripts in Dependency Order -->
+  <script src="js/models/types.js?v=3.1"></script>
+  <script src="js/services/storage.js?v=3.1"></script>
+  <script src="js/services/api.js?v=3.1"></script>
+  <script src="js/components/icons.js?v=3.1"></script>
+  <script src="js/components/charts.js?v=3.1"></script>
+  <script src="js/components/modals.js?v=3.1"></script>
+  <script src="js/views/landing.js?v=3.1"></script>
+  <script src="js/views/auth.js?v=3.1"></script>
+  <script src="js/views/patientDashboard.js?v=3.1"></script>
+  <script src="js/views/findDoctors.js?v=3.1"></script>
+  <script src="js/views/doctorProfile.js?v=3.1"></script>
+  <script src="js/views/bookingWizard.js?v=3.1"></script>
+  <script src="js/views/myAppointments.js?v=3.1"></script>
+  <script src="js/views/doctorPortal.js?v=3.1"></script>
+  <script src="js/views/adminDashboard.js?v=3.1"></script>
+  <script src="js/views/profile.js?v=3.1"></script>
+  <script src="js/app.js?v=3.1"></script>
+
+</body>
+
+</html>
